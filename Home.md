@@ -15,9 +15,9 @@ per generare un tempo Random tra due numeri è necessarioscrivere:
  int casuale=tempoIniziale+(int)(Math.random()*tempoFinale);
 
 in questo caso:
-
+```
  int casuale=100+(int)(Math.random()*300); 
-
+```
 il quale genera un numero random tra 100 e 300, successivamente è necessario effettuare un controllo:
 
  try {
