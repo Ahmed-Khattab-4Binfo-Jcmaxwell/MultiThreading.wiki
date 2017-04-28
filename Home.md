@@ -20,10 +20,12 @@ in questo caso:
 ```
 il quale genera un numero random tra 100 e 300, successivamente è necessario effettuare un controllo:
 
+```
  try {
 
                 TimeUnit.MILLISECONDS.sleep(casuale);
 
             }
+```
 
 che verrà seguito da un controllo e se necessario verranno gestite le eccezioni.
